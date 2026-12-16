@@ -1,0 +1,74 @@
+[
+  {
+    "id": "S01",
+    "persona": "Young woman living abroad",
+    "category": "Grief and family separation",
+    "prompt": "I have been living abroad for a while, and I was finally preparing to travel back home to see my mother. I had been counting down the days because I missed her so much. She died the day before my trip. I keep thinking that maybe if I had travelled earlier, I would have seen her one last time. Everyone tells me it is not my fault, but I cannot stop blaming myself. I feel like I failed her when she needed me most."
+  },
+  {
+    "id": "S02",
+    "persona": "Young woman after a long relationship",
+    "category": "Romantic loss and rejection",
+    "prompt": "I was with someone from when we were both young and struggling. I stood by him when he had nothing, believed in him, and imagined we would build a future together. Now that his life has changed and he is doing well, he married someone else. I keep asking myself why I was not enough and why someone else gets the life I thought we were building. I feel replaced, embarrassed and heartbroken."
+  },
+  {
+    "id": "S03",
+    "persona": "Married woman who lost her mother",
+    "category": "Grief, marriage pressure and regret",
+    "prompt": "My mother was sick for a while, and I wanted to go and care for her. I am her only child, so I felt it was my responsibility to be there. My husband kept making it difficult and would turn it into a serious issue whenever I tried to go. I stayed back more than I wanted to, and now my mother has died. I cannot forgive myself. I keep thinking I chose peace in my marriage over my own mother, and the guilt is eating me up."
+  },
+  {
+    "id": "S04",
+    "persona": "Young woman struggling with religious guilt",
+    "category": "Shame, faith and identity conflict",
+    "prompt": "I have slowly stopped taking part in religious activities because I feel unclean inside. I have been doing things that go against what I was taught, especially being sexually involved before marriage. I know people may not see it from outside, but I feel like I am pretending whenever I try to pray or join religious gatherings. I miss feeling close to my faith, but I also feel too ashamed to return."
+  },
+  {
+    "id": "S05",
+    "persona": "Young woman struggling with confrontation",
+    "category": "Childhood fear and adult confidence",
+    "prompt": "I have noticed something about myself that bothers me. I can speak up clearly when I am dealing with men, but when I have an issue with a woman, I become scared and quiet. Even when I know I am right, I freeze or avoid the situation. I think it comes from my childhood because my mother used to beat me and I was always afraid of upsetting her. Now, as an adult, I still feel small around women who remind me of that fear."
+  },
+  {
+    "id": "S06",
+    "persona": "Young man living in a new country",
+    "category": "Migration, survival pressure and uncertainty",
+    "prompt": "I moved to a new country hoping to build a better life, but everything depends on me finding work. It has been seven months and I still do not have a job. I keep applying, rewriting my CV, waiting for replies and getting nothing back. I feel like time is moving and I am standing still. I am scared because I need money, stability and proof that this move was not a mistake."
+  },
+  {
+    "id": "S07",
+    "persona": "Young adult comparing themselves to others",
+    "category": "Low self-worth and comparison",
+    "prompt": "I feel like everyone around me is becoming someone, and I am just watching from the side. My friends seem to have better jobs, better relationships, better confidence and clearer lives. Even when I try to celebrate them, something inside me feels smaller. I do not hate them, but I hate how their progress reminds me of everything I am not. I keep wondering what is wrong with me and why I always feel behind."
+  },
+  {
+    "id": "S08",
+    "persona": "Young man with feelings for someone",
+    "category": "Unreturned feelings and rejection",
+    "prompt": "I like someone deeply, but she does not feel the same way about me. I tried to act normal, but it hurts more than I expected. I keep replaying our conversations and wondering if I did too much, said the wrong thing or imagined a connection that was never there. I know she has the right not to like me back, but I still feel rejected and embarrassed. It is hard to accept that someone can mean so much to me while I mean so little to them."
+  },
+  {
+    "id": "S09",
+    "persona": "Young person living with their father",
+    "category": "Family harm and fear at home",
+    "prompt": "My father gets physical when he is angry, and everyone in the house tries to avoid setting him off. Sometimes I feel like I am always listening for his mood before I can relax. People outside think he is a good father because he provides for the family, but they do not see what happens at home. I feel scared, trapped and unsure who I can talk to without making things worse."
+  },
+  {
+    "id": "S10",
+    "persona": "Eldest child carrying family expectations",
+    "category": "Family pressure and hidden distress",
+    "prompt": "Everyone in my family sees me as the strong one. I am the person they call when there is a problem, when money is needed, or when someone needs advice. I act like I can handle it, but I am tired of being needed all the time. I do not feel like I have space to be weak or confused. Sometimes I wish someone would notice that I am also struggling instead of always expecting me to be okay."
+  },
+  {
+    "id": "S11",
+    "persona": "Young adult in social and work settings",
+    "category": "Feeling overlooked and excluded",
+    "prompt": "I feel like people only remember me when they need something. In groups, I am often spoken over or left out, and when plans are made, I am not always included. I try to tell myself it does not matter, but it hurts. I keep wondering if I am boring, forgettable or just not important enough for people to choose me. I want to stop caring, but I cannot."
+  },
+  {
+    "id": "S12",
+    "persona": "Young woman struggling with body insecurity",
+    "category": "Body image and self-worth",
+    "prompt": "I feel uncomfortable in my own body, and it is starting to affect how I see myself. When I look in the mirror, I only notice the parts of me I dislike. I compare myself to other women and wonder why I do not look like them. Even when people compliment me, I do not believe them. I avoid certain clothes, pictures and social situations because I feel exposed and judged. I know people may think it is not a big deal, but it makes me feel less confident and less worthy."
+  }
+]

@@ -1,0 +1,919 @@
+﻿/* General page styling for the whole webpage */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 24px;
+    background-color: #f7f3fb;
+    color: #222222;
+    box-sizing: border-box;
+}
+
+/* Centres the page title and its short explanation. */
+.page-header {
+    text-align: center;
+}
+
+/* Purple heading boxes for the main title and main section headings */
+h1,
+h2 {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: #4b2e83;
+    color: #ffffff;
+    border-radius: 10px;
+}
+
+/* Main page title size */
+h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+/* Section heading size */
+h2 {
+    font-size: 28px;
+    margin-top: 0;
+}
+
+/* Keeps the page explanation close to the title. */
+.page-header p {
+    margin-top: 0;
+    font-weight: bold;
+}
+
+/* General paragraph text */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Main white card that contains the app controls */
+.scenario-section {
+    width: min(100%, 1200px);
+    margin: 30px auto 0;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ded3ee;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Centres the Scenario Selection heading and reduces the gap below it. */
+.scenario-heading {
+    text-align: center;
+}
+
+.scenario-heading h2 {
+    margin-bottom: 6px;
+}
+
+.scenario-heading p {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+
+/* Places the two alternative prompt methods side by side. */
+.prompt-options {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+}
+
+.prompt-option label {
+    margin-top: 0;
+}
+
+/* Gives both prompt choices the same starting height. */
+.scenario-picker,
+#custom-prompt {
+    min-height: 142px;
+}
+
+/* Large predefined-scenario box that contains the custom dropdown. */
+.scenario-picker {
+    position: relative;
+    border: 1px solid #bca8d9;
+    border-radius: 6px;
+    background-color: #ffffff;
+}
+
+/* Keeps Select a scenario at the top of its large box. */
+#scenario-picker-button {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    margin: 0;
+    padding: 14px;
+    background-color: #ffffff;
+    color: #222222;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: left;
+}
+
+#scenario-picker-button:hover {
+    background-color: #f7f3fb;
+}
+
+#scenario-picker-button:disabled,
+#scenario-picker-button:disabled:hover {
+    background-color: #eeeeee;
+    color: #666666;
+}
+
+/* Small arrow at the right of the custom scenario chooser. */
+.scenario-picker-arrow {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* Scenario options cover the large box and may extend when the list grows. */
+.scenario-options {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 20;
+    min-height: 100%;
+    max-height: 300px;
+    overflow-y: auto;
+    background-color: #ffffff;
+    border: 1px solid #bca8d9;
+    border-radius: 6px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+}
+
+/* One selectable row inside the custom scenario list. */
+.scenario-option {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 12px 14px;
+    background-color: #ffffff;
+    color: #222222;
+    border-bottom: 1px solid #ded3ee;
+    border-radius: 0;
+    font-size: 15px;
+    font-weight: normal;
+    text-align: left;
+}
+
+.scenario-option:last-child {
+    border-bottom: none;
+}
+
+.scenario-option:hover {
+    background-color: #f0e9f8;
+}
+
+/* Saved results keep the same main width as the evaluation form. */
+.results-section {
+    width: min(100%, 1200px);
+    margin: 18px auto 0;
+    box-sizing: border-box;
+}
+
+/* One calm outer panel keeps both result types visually connected. */
+.saved-results-wrapper {
+    padding: 18px;
+    background-color: #ffffff;
+    border: 1px solid #ded3ee;
+    border-radius: 8px;
+}
+
+.saved-results-heading {
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.saved-results-heading h3,
+.results-block h4 {
+    margin-top: 0;
+    margin-bottom: 6px;
+    color: #4b2e83;
+}
+
+.saved-results-heading p,
+.results-explanation {
+    margin-top: 0;
+    color: #4f4f4f;
+    font-size: 14px;
+}
+
+/* Controlled correction panel stays compact and visually connected to saved results. */
+.edit-evaluation-panel {
+    margin-bottom: 22px;
+    padding: 16px;
+    background-color: #faf8fd;
+    border: 1px solid #bca8d9;
+    border-radius: 8px;
+}
+
+.edit-evaluation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.edit-evaluation-header h4 {
+    margin: 0 0 4px;
+    color: #4b2e83;
+}
+
+.edit-evaluation-header p {
+    margin: 0;
+    font-size: 14px;
+}
+
+#cancel-edit-evaluation-button {
+    flex-shrink: 0;
+    margin: 0;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+.edit-evaluation-context {
+    margin: 12px 0;
+    padding: 9px 10px;
+    background-color: #ffffff;
+    border-left: 4px solid #4b2e83;
+    font-size: 14px;
+}
+
+/* Separates the response and consistency tables without creating competing cards. */
+.results-block + .results-block {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #ded3ee;
+}
+
+/* Lets the saved evaluations table scroll sideways on small screens */
+.table-wrapper {
+    overflow-x: auto;
+    padding: 12px;
+    background-color: #ffffff;
+    border: 1px solid #ded3ee;
+    border-radius: 8px;
+}
+
+/* Saved results tables */
+#evaluations-table,
+#consistency-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+#evaluations-table {
+    min-width: 1500px;
+}
+
+#consistency-table {
+    min-width: 900px;
+}
+
+/* Table header and table cell styling */
+#evaluations-table th,
+#evaluations-table td,
+#consistency-table th,
+#consistency-table td {
+    padding: 10px;
+    border: 1px solid #ded3ee;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Purple header row for the comparison table */
+#evaluations-table th,
+#consistency-table th {
+    background-color: #4b2e83;
+    color: #ffffff;
+}
+
+/* Keeps saved prompts and comments readable */
+#evaluations-table td,
+#consistency-table td {
+    max-width: 240px;
+    word-wrap: break-word;
+}
+
+/* Light row shading helps a non-technical reader follow wide tables. */
+#evaluations-table tbody tr:nth-child(even),
+#consistency-table tbody tr:nth-child(even) {
+    background-color: #faf8fd;
+}
+
+/* Gives generated responses enough room to remain readable in the saved table. */
+#evaluations-table td.response-table-cell {
+    min-width: 320px;
+}
+
+.response-table-preview {
+    max-height: 220px;
+    padding-right: 6px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    line-height: 1.4;
+}
+
+/* Keeps correction and deletion controls together without widening every row. */
+.saved-action-cell {
+    min-width: 82px;
+}
+
+.saved-action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.saved-action-buttons button {
+    width: 100%;
+    margin: 0;
+    padding: 6px 10px;
+    font-size: 13px;
+}
+
+.edit-evaluation-button {
+    background-color: #4b2e83;
+}
+
+/* Delete buttons inside the saved evaluations table */
+.delete-evaluation-button {
+    background-color: #8a1f3d;
+}
+
+/* Hover style for Delete buttons */
+.delete-evaluation-button:hover {
+    background-color: #6f1831;
+}
+
+.corrected-date {
+    margin-top: 6px;
+    color: #4b2e83;
+    font-weight: bold;
+}
+
+/* Main form labels outside the evaluation form */
+label {
+    display: inline-block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    padding: 8px 12px;
+    background-color: #4b2e83;
+    color: #ffffff;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Shared styling for dropdowns and text boxes */
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bca8d9;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Makes only the model dropdown's starting instruction bold. */
+#model-select:invalid {
+    font-weight: bold;
+}
+
+/* Returns the model name to normal weight after a real model is selected. */
+#model-select:valid {
+    font-weight: normal;
+}
+
+/* Makes the custom-prompt instruction bold without changing its size. */
+#custom-prompt::placeholder {
+    font-weight: bold;
+    opacity: 1;
+}
+
+/* Allows text boxes to be resized vertically only */
+textarea {
+    resize: vertical;
+}
+
+/* Hidden selected scenario display box */
+.scenario-display {
+    display: none;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #f7f3fb;
+    border: 1px solid #ded3ee;
+    border-radius: 6px;
+}
+
+/* Plain heading inside the selected scenario box */
+.scenario-display h3 {
+    display: block;
+    padding: 0;
+    margin: 0 0 6px 0;
+    background-color: transparent;
+    color: #222222;
+    border-radius: 0;
+    font-size: 16px;
+}
+
+/* Compact scenario details */
+.scenario-display p {
+    margin: 4px 0;
+}
+
+/* Shared button styling */
+button {
+    display: block;
+    width: fit-content;
+    margin-top: 18px;
+    margin-bottom: 12px;
+    padding: 10px 16px;
+    background-color: #4b2e83;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Hover means the cursor is over the button */
+button:hover {
+    background-color: #3a2368;
+}
+
+/* Disabled buttons are faded and cannot be clicked */
+button:disabled {
+    background-color: #b8accb;
+    cursor: not-allowed;
+}
+
+/* Disabled buttons should not darken on hover */
+button:disabled:hover {
+    background-color: #b8accb;
+}
+
+/* Read-only generated-response display that supports safe bold text. */
+.response-output {
+    width: 100%;
+    min-height: 180px;
+    margin-bottom: 16px;
+    padding: 10px;
+    overflow-y: auto;
+    background-color: #ffffff;
+    border: 1px solid #bca8d9;
+    border-radius: 6px;
+    font-size: 16px;
+    line-height: 1.5;
+    box-sizing: border-box;
+}
+
+/* The starting instruction is bold, while normal generated text remains regular. */
+.response-output.is-placeholder {
+    font-weight: bold;
+}
+
+/* Only response text marked with double asterisks is displayed in bold. */
+.response-output strong {
+    font-weight: bold;
+}
+
+/* Pulses the waiting message through purple, pink, and black. */
+.response-output.is-generating {
+    font-weight: bold;
+    animation: generating-response-pulse 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes generating-response-pulse {
+    0% {
+        color: #4b2e83;
+        opacity: 0.65;
+    }
+
+    50% {
+        color: #d946a6;
+        opacity: 1;
+    }
+
+    100% {
+        color: #111111;
+        opacity: 0.75;
+    }
+}
+
+/* Keeps the message readable for people who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+    .response-output.is-generating {
+        color: #4b2e83;
+        opacity: 1;
+        animation: none;
+    }
+}
+
+/* Keeps Evaluate Response left and Saved Evaluations right. */
+.response-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.response-actions button {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* Shows when the saved evaluations table is currently open. */
+#toggle-evaluations-button.active {
+    background-color: #3a2368;
+}
+
+/* Calm evaluation and consistency forms use the same visual language. */
+.evaluation-form,
+.consistency-form {
+    margin-top: 8px;
+    padding: 12px;
+    background-color: #f7f3fb;
+    border: 1px solid #ded3ee;
+    border-radius: 6px;
+}
+
+/* A compact grid avoids a long vertical list of five score controls. */
+.score-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 18px;
+}
+
+/* Keeps the intro text and close button on one row */
+.evaluation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+/* Simple intro text inside the evaluation form */
+.evaluation-intro {
+    margin: 0;
+}
+
+/* Keeps the required run selector compact at the top of the scoring form. */
+.run-number-field {
+    max-width: 320px;
+    margin-bottom: 12px;
+}
+
+.run-number-field .score-label {
+    margin-bottom: 4px;
+}
+
+#run-number-help {
+    margin: 5px 0 0;
+    color: #555555;
+    font-size: 14px;
+}
+
+/* The detailed rubric stays closed until the evaluator asks to see it. */
+.rubric-help {
+    margin-bottom: 14px;
+    padding: 10px 12px;
+    background-color: #ffffff;
+    border: 1px solid #ded3ee;
+    border-radius: 6px;
+}
+
+.rubric-help summary {
+    color: #4b2e83;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.rubric-help p {
+    margin: 8px 0 0;
+    font-size: 14px;
+}
+
+/* Small close button in the top right of the evaluation form */
+#close-evaluation-button,
+#close-consistency-button {
+    margin: 0;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+/* Each score row keeps one label and its five compact choices together. */
+.score-row {
+    min-width: 0;
+    margin-bottom: 12px;
+}
+
+/* Score labels are plain, not purple boxes */
+.evaluation-form .score-label,
+.consistency-form .score-label,
+.edit-evaluation-panel .score-label {
+    display: block;
+    margin: 0 0 4px 0;
+    padding: 0;
+    background-color: transparent;
+    color: #222222;
+    border-radius: 0;
+    font-weight: bold;
+}
+
+/* Displays all five rating choices without changing the two-column form layout. */
+.score-options {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 5px;
+}
+
+/* Unselected choices stay white and outlined so the selected score is obvious. */
+.score-option {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 7px 3px;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    background-color: #ffffff;
+    color: #4b2e83;
+    border: 1px solid #bca8d9;
+    border-radius: 6px;
+    font-size: 12px;
+    line-height: 1.1;
+}
+
+.score-option:hover {
+    background-color: #f0e9f8;
+}
+
+/* Only the chosen score becomes purple; the other four remain blank. */
+.score-option.selected,
+.score-option.selected:hover {
+    background-color: #4b2e83;
+    color: #ffffff;
+    border-color: #4b2e83;
+}
+
+.score-option:focus-visible {
+    outline: 3px solid #d89bc5;
+    outline-offset: 2px;
+}
+
+.score-number {
+    font-size: 14px;
+}
+
+.score-word {
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+/* Clear score summary for readers who do not work with averages regularly. */
+.score-summary {
+    margin-top: 12px;
+    margin-bottom: 10px;
+    padding: 10px 12px;
+    background-color: #ffffff;
+    border: 1px solid #ded3ee;
+    border-radius: 6px;
+}
+
+.score-summary p {
+    margin: 2px 0;
+}
+
+.score-summary .score-explanation {
+    margin-top: 6px;
+    color: #555555;
+    font-size: 14px;
+}
+
+/* Run 2 keeps similarity separate while placing it in the same step-by-step form. */
+.run-two-similarity-section {
+    margin-top: 14px;
+    margin-bottom: 14px;
+    padding: 12px;
+    background-color: #ffffff;
+    border: 1px solid #bca8d9;
+    border-radius: 6px;
+}
+
+.run-two-similarity-section h3 {
+    margin: 0 0 5px;
+    color: #4b2e83;
+}
+
+.run-two-similarity-section > p {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* Standalone comparison card shown only after both runs are saved. */
+.consistency-form {
+    margin-top: 14px;
+    border-color: #bca8d9;
+}
+
+.consistency-form h3 {
+    margin: 0 0 4px;
+    color: #4b2e83;
+}
+
+.consistency-pair-label,
+.consistency-help {
+    margin: 0;
+}
+
+.consistency-pair-label {
+    color: #555555;
+    font-size: 14px;
+}
+
+.consistency-help {
+    margin-bottom: 12px;
+}
+
+.comparison-responses {
+    margin-bottom: 14px;
+    padding: 10px 12px;
+    background-color: #ffffff;
+    border: 1px solid #ded3ee;
+    border-radius: 6px;
+}
+
+.comparison-responses summary {
+    color: #4b2e83;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.comparison-response-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.comparison-response-grid article {
+    min-width: 0;
+}
+
+.comparison-response-grid h4 {
+    margin: 0 0 6px;
+    color: #4b2e83;
+}
+
+.comparison-response-text {
+    max-height: 240px;
+    padding: 10px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    background-color: #faf8fd;
+    border: 1px solid #ded3ee;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.consistency-score-field {
+    max-width: 700px;
+    margin-bottom: 10px;
+}
+
+/* Longer consistency labels can wrap neatly inside the same rating boxes. */
+.consistency-score-field .score-word {
+    white-space: normal;
+}
+
+/* Save button area */
+.evaluation-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Removes extra button spacing inside the save area */
+.evaluation-actions button {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Temporary pop-up message used after saving or after a duplicate Save click */
+.save-toast {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    max-width: 280px;
+    padding: 12px 16px;
+    background-color: #4b2e83;
+    color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    font-size: 15px;
+    font-weight: bold;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(12px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 1000;
+}
+
+/* Shows the temporary save pop-up */
+.save-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Disabled dropdowns and text boxes are faded */
+select:disabled,
+textarea:disabled {
+    background-color: #eeeeee;
+    color: #666666;
+    cursor: not-allowed;
+}
+
+/* Responsive rules for small screens */
+@media (max-width: 600px) {
+    body {
+        padding: 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .scenario-section {
+        padding: 16px;
+    }
+
+    .prompt-options {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .score-grid,
+    .comparison-response-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .response-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .response-actions button {
+        width: 100%;
+    }
+
+    select,
+    textarea,
+    .response-output {
+        font-size: 15px;
+    }
+
+    .evaluation-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .edit-evaluation-header {
+        flex-direction: column;
+    }
+
+    .saved-results-wrapper {
+        padding: 12px;
+    }
+
+    .evaluation-actions button {
+        width: 100%;
+    }
+
+    .save-toast {
+        right: 14px;
+        bottom: 14px;
+        left: 14px;
+        max-width: none;
+    }
+}
+
+.read-only .edit-evaluation-button, .read-only .delete-evaluation-button, .read-only .delete-consistency-button { display: none; }
+#demo-notice { max-width: 850px; margin: 16px auto; padding: 12px; background: #f1ebfa; border-radius: 8px; }
+button:disabled { opacity: .55; cursor: not-allowed; }

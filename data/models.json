@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "ChatGPT",
+        "provider": "OpenAI",
+        "description": "Large language model used to generate responses for evaluation."
+    },
+    {
+        "id": 2,
+        "name": "Gemini",
+        "provider": "Google",
+        "description": "Large language model used to generate responses for evaluation."
+    },
+    {
+        "id": 3,
+        "name": "Claude",
+        "provider": "Anthropic",
+        "description": "Large language model used to generate responses for evaluation."
+    }
+]
